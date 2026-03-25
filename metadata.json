@@ -1,0 +1,5 @@
+{
+  "name": "ShelfSignal",
+  "description": "A fast, deterministic household restock planner that helps you know what will run out first and what to buy now.",
+  "requestFramePermissions": []
+}

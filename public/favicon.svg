@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#FDFBF7" />
+  <!-- Shelves -->
+  <path d="M6 14h20M6 24h20" stroke="#2D3748" stroke-width="2" stroke-linecap="round" />
+  <!-- Items (Dots) -->
+  <circle cx="10" cy="11" r="2.5" fill="#4A8E8B" />
+  <circle cx="16" cy="11" r="2.5" fill="#4A8E8B" />
+  <circle cx="22" cy="11" r="2.5" fill="#4A8E8B" />
+  
+  <circle cx="10" cy="21" r="2.5" fill="#4A8E8B" />
+  <circle cx="16" cy="21" r="2.5" fill="#4A8E8B" />
+  
+  <!-- Alert Ring on the last item -->
+  <circle cx="22" cy="21" r="2.5" fill="#FF6347" />
+  <circle cx="22" cy="21" r="4.5" fill="none" stroke="#FF6347" stroke-width="1.5" />
+</svg>
